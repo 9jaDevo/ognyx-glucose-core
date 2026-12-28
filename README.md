@@ -4,9 +4,9 @@
 
 `Dart 3.4+` · `No dependencies` · `mmol/L` · [MIT](LICENSE)
 
-![Of five synthetic readings, three are in range. Of twelve covered minutes, ten are in range. Thirteen minutes are unknown.](doc/images/coverage.svg)
+[**Try the Flutter demo**](https://ognjenobradovic.github.io/ognyx-glucose-core/) · [Read the article](doc/time-in-range.md) · [Roadmap](ROADMAP.md) · [Discussions](https://github.com/OgnjenObradovic/ognyx-glucose-core/discussions)
 
-**Why are 60% and 83.3% both correct?** The first counts readings. The second counts covered minutes. In this example the sensor has a 13-minute gap, so only 48% of the requested time is covered. Always show coverage next to a time-based percentage.
+The demo illustrates this library with synthetic readings. The separate Ognyx Gluco mobile application is private and is not included here.
 
 [Quick start](#quick-start) · [Calculation methods](doc/METHODS.md) · [Example](example/ognyx_glucose_core_example.dart) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
@@ -28,7 +28,7 @@ dependencies:
     path: ../ognyx-glucose-core
 ```
 
-For the hosted pre-release, once it is available on [pub.dev](https://pub.dev/packages/ognyx_glucose_core/versions/0.1.0-dev.1), use the following command instead of a local path.
+For the hosted pre-release on [pub.dev](https://pub.dev/packages/ognyx_glucose_core/versions/0.1.0-dev.1), use the following command instead of a local path.
 
 ```sh
 dart pub add ognyx_glucose_core:0.1.0-dev.1
@@ -84,8 +84,6 @@ Expected output is `In range 83.3%` and `Covered 48.0%`. The reading at minute 2
 Use one stream per series. Pass UTC **source** times and positive finite concentrations in mmol/L. The series sorts readings and collapses identical repeats. Conflicting values at one timestamp raise `ArgumentError`. The library cannot identify a mislabeled unit.
 
 ## Build a daily profile
-
-![Synthetic hourly profile over 14 days with a median line and two percentile bands.](doc/images/profile.svg)
 
 The [profile example](example/profile.dart) generates 14 invented days. At 14:00 UTC the median is 8.50 mmol/L and the P05–P95 band spans 7.04–9.96 mmol/L. The lines connect hourly bins for display. Each contributing day has one vote in each bin.
 

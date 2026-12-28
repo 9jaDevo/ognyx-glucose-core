@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081522">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="See how missing measurements change time in range. Explore a daily percentile profile using simulated glucose data, right in your browser.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23081522'/%3E%3Cpath d='M4 21L11 14L16 19L27 8' fill='none' stroke='%2354e4c3' stroke-width='3'/%3E%3C/svg%3E">
+  <title>Glucose explorer · Ognyx Glucose Core</title>
+  <style>body{margin:0;background:#081522;color:#cde6ed;font:16px sans-serif}#loading{padding:10vh 8vw}a{color:#53e3c4}</style>
+</head>
+<body>
+  <div id="loading">Loading the glucose explorer…<noscript>Enable JavaScript for the interactive demo or <a href="https://github.com/OgnjenObradovic/ognyx-glucose-core/blob/main/doc/time-in-range.md">read the worked example</a>.</noscript></div>
+  <script>window.addEventListener('flutter-first-frame', () => document.getElementById('loading')?.remove());</script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
