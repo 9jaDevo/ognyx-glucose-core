@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 348" width="960" height="348" role="img" aria-labelledby="title description">
+  <title id="title">Reading counts and elapsed time answer different questions</title>
+  <desc id="description">Synthetic example. Three of five readings are in range. Ten of twelve covered minutes are in range. Thirteen minutes are unobserved.</desc>
+  <defs>
+    <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#1c3249"/>
+      <path d="M-2 2L2 -2M0 12L12 0M10 14L14 10" stroke="#34516a" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="348" rx="22" fill="#081929"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#ecf7ff">
+    <text x="40" y="45" font-weight="bold" font-size="16" letter-spacing="2" fill="#4be1c5">OGNYX / GLUCOSE CORE</text>
+    <text x="920" y="45" text-anchor="end" font-size="16" fill="#b2c9df">Synthetic series · 25 minutes</text>
+    <g font-size="39" font-weight="bold">
+      <text x="40" y="112">60%</text><text x="339" y="112">83.3%</text><text x="642" y="112">48%</text>
+    </g>
+    <g font-size="17" fill="#b2c9df">
+      <text x="40" y="144">3 of 5 readings in range</text><text x="339" y="144">10 of 12 min in range</text><text x="642" y="144">12 of 25 min covered</text>
+    </g>
+    <path d="M302 80v68M605 80v68" stroke="#28435c"/>
+    <g font-size="17" text-anchor="middle" fill="#b2c9df">
+      <text x="50" y="207">0</text><text x="119" y="207">2</text><text x="291" y="207">7</text><text x="738" y="207">20</text><text x="910" y="207">25</text>
+    </g>
+    <path d="M50 222h69v44H50z" fill="#ffa773"/>
+    <path d="M119 222h172v44H119zM738 222h172v44H738z" fill="#4be1c5"/>
+    <path d="M291 222h447v44H291z" fill="url(#hatch)"/>
+    <g font-size="16" text-anchor="middle" font-weight="bold" fill="#081929">
+      <text x="84" y="250">2 m</text><text x="205" y="250">5 m</text>
+      <text x="514" y="250" fill="#ecf7ff">13 min unknown</text><text x="824" y="250">5 m</text>
+    </g>
+    <g font-size="16" fill="#c4d8ea">
+      <circle cx="56" cy="306" r="6" fill="#ffa773"/><text x="73" y="312">Below range</text>
+      <circle cx="227" cy="306" r="6" fill="#4be1c5"/><text x="244" y="312">In range</text>
+      <text x="910" y="312" text-anchor="end">Maximum gap · 5 min</text>
+    </g>
+  </g>
+</svg>

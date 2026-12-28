@@ -1,0 +1,10 @@
+name: ognyx_glucose_core
+description: Offline Dart calculations for glucose sample statistics, bounded time in range, daily percentile profiles and observed trends.
+version: 0.1.0-dev.1
+repository: https://github.com/OgnjenObradovic/ognyx-glucose-core
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+topics:
+  - glucose
+  - data-analysis
+  - statistics

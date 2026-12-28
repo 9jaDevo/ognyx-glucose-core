@@ -1,0 +1,36 @@
+name: Verify Dart library
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        sdk: ['3.4.0', '3.12.2', '3.14.5']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: dart-lang/setup-dart@cee4e449d4fea02e63936d7de06aebedcd436e91 # v1.9.0
+        with:
+          sdk: ${{ matrix.sdk }}
+          cache: false
+      - run: dart pub get --offline
+      - if: matrix.sdk == '3.14.5'
+        run: dart format --output=none --set-exit-if-changed lib test example
+      - run: dart analyze --fatal-infos
+      - run: dart run test/core_test.dart
+      - run: dart run test/reference_test.dart
+      - run: dart run example/ognyx_glucose_core_example.dart
+      - run: dart run example/profile.dart
+      - if: matrix.sdk == '3.14.5'
+        run: dart doc --output .dart_tool/api

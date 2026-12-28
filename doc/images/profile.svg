@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 388" width="960" height="388" role="img" aria-labelledby="title description">
+  <title id="title">Hourly glucose profile across 14 synthetic days</title>
+  <desc id="description">The line shows the median for each UTC hour. Bands show the central 50 and 90 percent of daily medians in mmol/L.</desc>
+  <rect width="960" height="388" rx="22" fill="#081929"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#ecf7ff">
+    <text x="36" y="44" font-size="23" font-weight="bold">Daily profile</text>
+    <text x="36" y="72" font-size="16" fill="#b2c9df">14 synthetic days · mmol/L</text>
+    <g font-size="16">
+      <path d="M469 48h26" stroke="#4be1c5" stroke-width="4"/><text x="504" y="54">Median</text>
+      <rect x="612" y="40" width="22" height="16" rx="3" fill="#167784"/><text x="644" y="54">P25–P75</text>
+      <rect x="784" y="40" width="22" height="16" rx="3" fill="#214568"/><text x="816" y="54">P05–P95</text>
+    </g>
+    <g fill="#b2c9df" font-size="16" text-anchor="end">
+      <path d="M68 310h851" stroke="#294660"/><text x="53" y="316">4</text>
+      <path d="M68 246h851" stroke="#294660"/><text x="53" y="252">6</text>
+      <path d="M68 182h851" stroke="#294660"/><text x="53" y="188">8</text>
+      <path d="M68 118h851" stroke="#294660"/><text x="53" y="124">10</text>
+    </g>
+    <polygon points="68,271.53 105,276.23 142,283.27 179,285.62 216,285.62 253,280.92 290,273.88 327,262.13 364,229.24 401,222.20 438,238.64 475,259.78 512,262.13 549,233.94 586,212.80 623,238.64 660,259.78 697,266.83 734,259.78 771,238.64 808,224.55 845,243.34 882,259.78 919,266.83 919,212.37 882,200.22 845,171.86 808,139.45 771,163.76 734,200.22 697,212.37 660,200.22 623,163.76 586,119.20 549,155.66 512,204.27 475,200.22 438,163.76 401,135.40 364,147.56 327,204.27 290,224.52 253,236.68 216,244.78 179,244.78 142,240.73 105,228.57 68,220.47" fill="#214568"/>
+    <polygon points="68,260.18 105,265.64 142,273.82 179,276.55 216,276.55 253,271.09 290,262.91 327,249.27 364,211.09 401,202.91 438,222.00 475,246.55 512,249.27 549,216.55 586,192.00 623,222.00 660,246.55 697,254.73 734,246.55 771,222.00 808,205.64 845,227.45 882,246.55 919,254.73 919,224.47 882,213.45 845,187.75 808,158.36 771,180.40 734,213.45 697,224.47 660,213.45 623,180.40 586,140.00 549,173.05 512,217.13 475,213.45 438,180.40 401,154.69 364,165.71 327,217.13 290,235.49 253,246.51 216,253.85 179,253.85 142,250.18 105,239.16 68,231.82" fill="#167784"/>
+    <polyline points="68,246.00 105,252.40 142,262.00 179,265.20 216,265.20 253,258.80 290,249.20 327,233.20 364,188.40 401,178.80 438,201.20 475,230.00 512,233.20 549,194.80 586,166.00 623,201.20 660,230.00 697,239.60 734,230.00 771,201.20 808,182.00 845,207.60 882,230.00 919,239.60" fill="none" stroke="#4be1c5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <g fill="#b2c9df" font-size="16" text-anchor="middle">
+      <text x="68" y="347">00:00</text>
+      <text x="216" y="347">04:00</text>
+      <text x="364" y="347">08:00</text>
+      <text x="512" y="347">12:00</text>
+      <text x="660" y="347">16:00</text>
+      <text x="808" y="347">20:00</text>
+      <text x="919" y="347">23:00</text>
+      <text x="490" y="376" font-size="14">UTC</text>
+    </g>
+  </g>
+</svg>
